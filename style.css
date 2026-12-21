@@ -5,3 +5,7 @@
 
 /* Compact portrait-led hero */
 .hero{padding:32px 0 32px;gap:40px;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);align-items:center}.hero h1{font-size:clamp(38px,5vw,64px);font-weight:700;letter-spacing:-.045em;margin-bottom:12px}.hero h2{font-size:clamp(23px,2.5vw,30px);font-weight:500;margin-bottom:12px}.hero-side{display:flex;flex-direction:column;align-items:center;gap:16px}.profile-photo{display:block;width:190px;height:190px;object-fit:cover;border-radius:12px;border:1px solid var(--border)}.hero-aside{width:100%;padding:20px}.hero-aside .eyebrow{margin-bottom:12px}.career-path{margin:12px 0;gap:10px}.career-path>div+div{padding-top:10px}.hero-aside>p:last-child{margin:0;font-size:14px}.hero-intro{min-width:0}.hero .lead{margin-bottom:0}.theme-option svg{display:block}.hero{scroll-margin-top:80px}@media(max-width:767px){.hero{padding:24px 0 28px;grid-template-columns:1fr;gap:24px}.hero h1{font-size:clamp(36px,8vw,52px)}.hero-side{align-items:flex-start}.profile-photo{width:160px;height:160px}.hero-aside{width:100%}}
+
+/* Align the introduction and portrait at the top. */
+.hero{align-items:start}.hero h1{font-size:clamp(34px,4vw,44px);letter-spacing:-.04em}.hero-side{align-items:center}.hero-intro{padding-top:0}.profile-photo{margin-top:0}
+@media(max-width:767px){.hero h1{font-size:clamp(30px,7vw,40px)}.hero-side{align-items:flex-start}}
