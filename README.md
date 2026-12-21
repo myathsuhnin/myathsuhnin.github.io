@@ -1,4 +1,4 @@
-# Myat Hsu Hnin — portfolio
+# Myat Hsu Hnin - portfolio
 
 ## Preview
 Extract the ZIP and open index.html in a browser. Internet access is needed for optional Google Fonts, Tailwind CDN and Iconify icons; local CSS supplies the core layout without them. No backend required.
